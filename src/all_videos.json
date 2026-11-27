@@ -1,5 +1,33 @@
 [
   {
+    "id": "JTTy3rvKLVQ",
+    "title": "Token Maxing makes us Depresso ? 🥲 Ft. @jvoisin, @pentest_swissky, @swapgs",
+    "links": [
+      "https://phrack.org/",
+      "https://projectzero.google/",
+      "https://www.veritasium.com/"
+    ],
+    "webpage_url": "https://www.youtube.com/watch?v=JTTy3rvKLVQ",
+    "upload_date": "20261119"
+  },
+  {
+    "id": "tL7qrCvZwGw",
+    "title": "Abusing CPUs For Leaks And Profit 😏 Ft.  @r3glisse / Wotena",
+    "links": [
+      "https://community.offenskill.com/",
+      "https://www.abhik.ai/concepts/systems/virtual-memory",
+      "https://projectzero.google/2018/01/reading-privileged-memory-with-side.html",
+      "https://leaky.page/",
+      "https://thehackernews.com/2024/08/ghostwrite-new-t-head-cpu-bugs-expose.html",
+      "https://github.com/openhwgroup/cva6",
+      "https://opentitan.org/documentation/index.html",
+      "https://chipwhisperer.readthedocs.io/en/latest/getting-started.html",
+      "https://nostarch.com/node/456"
+    ],
+    "webpage_url": "https://www.youtube.com/watch?v=tL7qrCvZwGw",
+    "upload_date": "20261111"
+  },
+  {
     "id": "5Y_WA8W4zQE",
     "title": "Monarch ⚔️ Skillarch Ft. @y0no",
     "links": [
