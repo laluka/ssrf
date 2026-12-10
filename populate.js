@@ -13,6 +13,7 @@ const CHANNEL_URLS = [
 const IGNORED_LINKS = new Set([
   'https://discord.gg/tH8wEpNKWS',
   'https://linktr.ee/TheLaluka',
+  'https://ref.wisprflow.ai/louka-jacques-chevallier-wpy7#give-a-cut-to-lalu-while-saving-time',
 ]);
 
 export function extractVideoId(value) {

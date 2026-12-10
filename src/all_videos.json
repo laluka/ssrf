@@ -1,5 +1,23 @@
 [
   {
+    "id": "WCNXmkQIZrA",
+    "title": "Service Worker by Day, C2 by Night - Mythic Browser Agent 🕵️‍♀️ Ft. @0x4g0ny @fir3n0x_",
+    "links": [
+      "https://fir3n0x.github.io/posts/injecting-browser-extension-without-the-store-introducing-stomp-py/",
+      "https://github.com/Fir3n0x/stomp",
+      "https://fir3n0x.github.io/posts/GAP-Ghost-Anchor-Persistence-Fileless-Extension-Persistence-in-Chromium-Browsers/",
+      "https://github.com/Fir3n0x/GAP",
+      "https://github.com/Fir3n0x/edgeshot",
+      "https://www.synacktiv.com/publications/lextension-fantome-infiltrer-chrome-par-des-voies-inexplorees",
+      "https://github.com/synacktiv/extloader",
+      "https://github.com/its-a-feature/Mythic",
+      "https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging",
+      "https://www.cse.chalmers.se/~andrei/cans20.pdf"
+    ],
+    "webpage_url": "https://www.youtube.com/watch?v=WCNXmkQIZrA",
+    "upload_date": "20261209"
+  },
+  {
     "id": "JTTy3rvKLVQ",
     "title": "Token Maxing makes us Depresso ? 🥲 Ft. @jvoisin, @pentest_swissky, @swapgs",
     "links": [

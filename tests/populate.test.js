@@ -8,7 +8,12 @@ import { extractVideoId, flattenEntries, toVideo } from '../populate.js';
 
 const video = {
   id: 'abcdefghijk', title: 'Example episode', upload_date: '20261023',
-  description: 'https://example.com https://example.com https://linktr.ee/TheLaluka',
+  description: [
+    'https://example.com',
+    'https://example.com',
+    'https://linktr.ee/TheLaluka',
+    'https://ref.wisprflow.ai/louka-jacques-chevallier-wpy7#give-a-cut-to-lalu-while-saving-time',
+  ].join(' '),
 };
 
 test('imports watch and youtu.be URLs, excluding Shorts and invalid IDs', () => {
